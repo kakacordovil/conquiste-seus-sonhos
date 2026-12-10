@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Presentes · Conquiste seus Sonhos em 68 segundos · @acienciaperfeita</title>
+  <meta name="description" content="Materiais gratuitos da série Conquiste seus Sonhos em 68 segundos, de @acienciaperfeita. Descarregue os presentes de cada episódio." />
+  <meta property="og:title" content="Presentes da série Conquiste seus Sonhos em 68 segundos" />
+  <meta property="og:description" content="Materiais gratuitos de @acienciaperfeita para cada episódio." />
+  <meta property="og:image" content="https://kakacordovil.github.io/conquiste-seus-sonhos/assets/escala-emocional.jpg" />
+  <meta name="theme-color" content="#3d4a3c" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --verde: #3d4a3c;
+      --verde-escuro: #2b352a;
+      --salvia: #dfe6d6;
+      --creme: #f7f3ea;
+      --areia: #efe3c4;
+      --tinta: #23281f;
+      --suave: #5d6657;
+      --linha: #d9d3c3;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Inter", system-ui, sans-serif;
+      color: var(--tinta);
+      background: var(--creme);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+
+    /* ── topo ── */
+    header {
+      background: var(--verde);
+      color: var(--creme);
+      padding: 56px 22px 72px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      right: -120px; top: -120px;
+      width: 340px; height: 340px;
+      border-radius: 50%;
+      border: 1px solid rgba(247,243,234,.18);
+      box-shadow: 0 0 0 40px rgba(247,243,234,.04), 0 0 0 90px rgba(247,243,234,.03);
+    }
+    .wrap { max-width: 760px; margin: 0 auto; position: relative; z-index: 1; }
+    .handle {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 14px; font-weight: 500; letter-spacing: .02em;
+      text-decoration: none; opacity: .9;
+    }
+    .handle:hover { opacity: 1; text-decoration: underline; }
+    .selo {
+      display: table; margin-top: 34px;
+      font-size: 12px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+      background: var(--areia); color: var(--verde-escuro);
+      padding: 6px 12px; border-radius: 999px;
+    }
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(34px, 8vw, 56px);
+      line-height: 1.05;
+      margin: 16px 0 14px;
+      letter-spacing: -.01em;
+    }
+    h1 em { font-style: italic; font-weight: 400; color: var(--areia); }
+    .lead { font-size: 17px; max-width: 540px; opacity: .9; }
+
+    /* ── lista ── */
+    main { padding: 0 22px 64px; margin-top: -40px; }
+    .card {
+      background: #fff;
+      border: 1px solid var(--linha);
+      border-radius: 18px;
+      overflow: hidden;
+      margin-bottom: 26px;
+      box-shadow: 0 10px 30px -18px rgba(43,53,42,.35);
+      scroll-margin-top: 20px;
+    }
+    .card:target { outline: 3px solid var(--areia); outline-offset: 3px; }
+    .preview {
+      display: block;
+      background: var(--salvia);
+      aspect-ratio: 16 / 8;
+      overflow: hidden;
+      border-bottom: 1px solid var(--linha);
+    }
+    .preview img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .5s ease; }
+    .preview:hover img { transform: scale(1.03); }
+    .corpo { padding: 24px 24px 26px; }
+    .meta {
+      display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center;
+      font-size: 13px; color: var(--suave); margin-bottom: 10px;
+    }
+    .ep {
+      font-weight: 600; letter-spacing: .08em;
+      background: var(--verde); color: var(--creme);
+      padding: 3px 9px; border-radius: 6px; font-size: 12px;
+    }
+    .novo {
+      font-weight: 600; font-size: 12px; color: var(--verde-escuro);
+      background: var(--areia); padding: 3px 9px; border-radius: 6px;
+    }
+    .card h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 27px; font-weight: 600; line-height: 1.15; margin-bottom: 4px;
+    }
+    .episodio-titulo { font-style: italic; color: var(--suave); margin-bottom: 14px; font-size: 15px; }
+    .descricao { font-size: 16px; margin-bottom: 22px; }
+    .acoes { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      font: 600 15px "Inter", sans-serif;
+      padding: 14px 20px; border-radius: 12px;
+      text-decoration: none; cursor: pointer; border: none;
+      transition: transform .15s ease, background .2s ease;
+    }
+    .btn:active { transform: scale(.98); }
+    .btn-principal { background: var(--verde); color: var(--creme); flex: 1 1 220px; justify-content: center; }
+    .btn-principal:hover { background: var(--verde-escuro); }
+    .btn-sec { background: var(--salvia); color: var(--verde-escuro); }
+    .btn-sec:hover { background: #d1dbc5; }
+    .btn svg { width: 18px; height: 18px; flex: none; }
+
+    .vazio { text-align: center; color: var(--suave); padding: 40px 0; }
+
+    /* ── rodapé ── */
+    .aviso {
+      background: var(--areia);
+      border-radius: 14px;
+      padding: 18px 20px;
+      font-size: 14px; color: var(--verde-escuro);
+      margin-top: 10px;
+    }
+    footer {
+      text-align: center; font-size: 13px; color: var(--suave);
+      padding: 0 22px 44px;
+    }
+    footer a { font-weight: 600; }
+
+    @media (max-width: 520px) {
+      header { padding: 40px 20px 64px; }
+      .corpo { padding: 20px 18px 22px; }
+      .card h2 { font-size: 24px; }
+      .btn-sec { flex: 1 1 100%; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a class="handle" href="https://instagram.com/acienciaperfeita" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+        @acienciaperfeita
+      </a>
+      <span class="selo">Presentes da série</span>
+      <h1>Conquiste seus Sonhos <em>em 68 segundos</em></h1>
+      <p class="lead">Cada episódio traz um material gratuito para levar a prática para o seu dia. Descarregue, imprima e use quantas vezes quiser.</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap" id="lista"></div>
+    <div class="wrap">
+      <p class="aviso">Estes materiais são ferramentas de autoconhecimento e não substituem acompanhamento profissional. Se o sofrimento for intenso ou persistente, procure apoio de um profissional de saúde.</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Feito com cuidado por <a href="https://instagram.com/acienciaperfeita" target="_blank" rel="noopener">@acienciaperfeita</a> · Partilhe o link desta página, não o ficheiro 💚</p>
+  </footer>
+
+  <script src="presentes.js"></script>
+  <script>
+    (function () {
+      const lista = document.getElementById("lista");
+      const itens = (window.PRESENTES || []).slice();
+      const icoDown = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>';
+      const icoVer = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>';
+      const icoLink = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>';
+
+      const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+      const fmtData = (iso) => {
+        if (!iso) return "";
+        const d = new Date(iso + "T12:00:00");
+        return d.toLocaleDateString("pt-PT", { day: "numeric", month: "long", year: "numeric" });
+      };
+      const diasDesde = (iso) => iso ? (Date.now() - new Date(iso + "T00:00:00").getTime()) / 864e5 : 999;
+
+      if (!itens.length) {
+        lista.innerHTML = '<p class="vazio">O primeiro presente chega em breve ✨</p>';
+        return;
+      }
+
+      lista.innerHTML = itens.map((p) => `
+        <article class="card" id="${esc(p.id)}">
+          ${p.imagem ? `<a class="preview" href="${esc(p.ficheiro)}" target="_blank" rel="noopener" aria-label="Ver ${esc(p.titulo)}"><img src="${esc(p.imagem)}" alt="Pré-visualização: ${esc(p.titulo)}" loading="lazy"></a>` : ""}
+          <div class="corpo">
+            <div class="meta">
+              ${p.episodio ? `<span class="ep">${esc(p.episodio)}</span>` : ""}
+              ${diasDesde(p.data) < 7 ? '<span class="novo">Novo</span>' : ""}
+              ${p.formato ? `<span>${esc(p.formato)}</span>` : ""}
+              ${p.data ? `<span>${esc(fmtData(p.data))}</span>` : ""}
+            </div>
+            <h2>${esc(p.titulo)}</h2>
+            ${p.tituloEpisodio ? `<p class="episodio-titulo">“${esc(p.tituloEpisodio)}”</p>` : ""}
+            <p class="descricao">${esc(p.descricao)}</p>
+            <div class="acoes">
+              <a class="btn btn-principal" href="${esc(p.ficheiro)}" download="${esc(p.nomeDownload || "")}">${icoDown} Descarregar grátis</a>
+              <a class="btn btn-sec" href="${esc(p.ficheiro)}" target="_blank" rel="noopener">${icoVer} Ver online</a>
+              <button class="btn btn-sec" type="button" data-link="${esc(p.id)}">${icoLink} <span>Copiar link</span></button>
+            </div>
+          </div>
+        </article>`).join("");
+
+      lista.addEventListener("click", async (e) => {
+        const b = e.target.closest("[data-link]");
+        if (!b) return;
+        const url = location.origin + location.pathname + "#" + b.dataset.link;
+        const label = b.querySelector("span");
+        try {
+          if (navigator.share) { await navigator.share({ url, title: document.title }); return; }
+          await navigator.clipboard.writeText(url);
+          label.textContent = "Link copiado!";
+        } catch (_) {
+          label.textContent = url;
+        }
+        setTimeout(() => (label.textContent = "Copiar link"), 2200);
+      });
+    })();
+  </script>
+</body>
+</html>
