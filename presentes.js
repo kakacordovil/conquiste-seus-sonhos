@@ -12,6 +12,19 @@
 
 window.PRESENTES = [
   {
+    id: "ep-03",
+    episodio: "EP. 03",
+    tituloEpisodio: "Preocupação com o que ainda não aconteceu",
+    titulo: "A vida acontece agora",
+    descricao:
+      "Uma prática de aterramento de 68 segundos em três passos (sinta o seu corpo, reconheça o ambiente, habite o presente) para trazer a atenção de volta ao agora. Inclui uma ferramenta com frases para sair da ansiedade pelo futuro e voltar ao presente, e um espaço para escrever o que você percebe e aprecia neste momento.",
+    ficheiro: "files/ep03-aterramento.pdf",
+    nomeDownload: "EP03-Aterramento-acienciaperfeita.pdf",
+    imagem: "assets/ep03-aterramento.jpg",
+    formato: "PDF · 2 páginas",
+    data: "2026-12-12",
+  },
+  {
     id: "ep-02",
     episodio: "EP. 02",
     tituloEpisodio: "O medo de dar certo",
