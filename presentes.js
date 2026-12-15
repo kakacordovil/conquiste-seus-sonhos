@@ -12,6 +12,19 @@
 
 window.PRESENTES = [
   {
+    id: "ep-06",
+    episodio: "EP. 06",
+    tituloEpisodio: "Quando você não se sente merecedora",
+    titulo: "Eu me permito receber",
+    descricao:
+      "Uma prática de crenças e diálogo interno de 68 segundos em três passos (identifique a crença, questione a crença, construa um novo diálogo). Inclui uma ferramenta para transformar crenças que limitam o seu merecimento, uma ponte gradual entre a crença antiga e a nova, e perguntas para você escrever a sua.",
+    ficheiro: "files/ep06-eu-me-permito-receber.pdf",
+    nomeDownload: "EP06-Eu-me-permito-receber-acienciaperfeita.pdf",
+    imagem: "assets/ep06-eu-me-permito-receber.jpg",
+    formato: "PDF · 3 páginas",
+    data: "2026-12-15",
+  },
+  {
     id: "ep-03",
     episodio: "EP. 03",
     tituloEpisodio: "Preocupação com o que ainda não aconteceu",
