@@ -12,6 +12,19 @@
 
 window.PRESENTES = [
   {
+    id: "ep-08",
+    episodio: "EP. 08",
+    tituloEpisodio: "Como sair de um pensamento repetitivo",
+    titulo: "Onde você coloca a sua atenção?",
+    descricao:
+      "Uma prática de redirecionamento da atenção de 68 segundos em três passos (reconheça o ciclo, questione a utilidade, escolha um novo foco). Inclui uma explicação sobre ruminação e neuroplasticidade, exemplos para trocar um pensamento repetitivo por um novo foco, a transição gradual da ruminação à presença e o seu mapa de atenção para preencher.",
+    ficheiro: "files/ep08-onde-voce-coloca-a-sua-atencao.pdf",
+    nomeDownload: "EP08-Onde-voce-coloca-a-sua-atencao-acienciaperfeita.pdf",
+    imagem: "assets/ep08-onde-voce-coloca-a-sua-atencao.jpg",
+    formato: "PDF · 5 páginas",
+    data: "2026-12-17",
+  },
+  {
     id: "ep-06",
     episodio: "EP. 06",
     tituloEpisodio: "Quando você não se sente merecedora",
