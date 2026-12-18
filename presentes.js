@@ -12,6 +12,19 @@
 
 window.PRESENTES = [
   {
+    id: "ep-09",
+    episodio: "EP. 09",
+    tituloEpisodio: "Sentir antes de conquistar",
+    titulo: "Sinta antes de conquistar",
+    descricao:
+      "Uma visualização guiada de 68 segundos em três passos (escolha a experiência, habite essa experiência, cultive a emoção). Inclui uma explicação sobre o cérebro e a imaginação, uma ferramenta para descobrir o que você realmente deseja sentir, a transição gradual da espera à experiência e um caderno de prática para preencher.",
+    ficheiro: "files/ep09-sinta-antes-de-conquistar.pdf",
+    nomeDownload: "EP09-Sinta-antes-de-conquistar-acienciaperfeita.pdf",
+    imagem: "assets/ep09-sinta-antes-de-conquistar.jpg",
+    formato: "PDF · 6 páginas",
+    data: "2026-12-18",
+  },
+  {
     id: "ep-08",
     episodio: "EP. 08",
     tituloEpisodio: "Como sair de um pensamento repetitivo",
